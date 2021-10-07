@@ -2,7 +2,7 @@ Welcome to the group1 wiki! We will be sharing information about The Difference 
 
 Team members:
 * Abe
-* Carli
+* [Carli](https://github.com/carlianderson/group1/wiki/Carli)
 * Dee Dee
 * Glenn
 * Ozzy
