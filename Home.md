@@ -5,5 +5,5 @@ Team members:
 * [Carli](https://github.com/carlianderson/group1/wiki/Carli)
 * [Dee Dee](https://github.com/carlianderson/group1/wiki/Dee-Dee)
 * Glenn
-* Ozzy
+* [Ozzy](https://github.com/carlianderson/group1/wiki/Ozzy)
   
