@@ -1,3 +1,5 @@
+# Disadvantages of Low Level Programming Languages
+
 Although low level programming languages are easy for computers to read, they can be difficult for humans to learn and to use. Because low level programming languages are written using numerical codes, they are cumbersome to write and modify. Most beginning programmers learn a high level language first for these reasons. 
 
 Also, since they are highly specific to the architecture they were designed for, they are not easily portable to other applications. This inflexibility in reusing existing code is very inefficient. 
