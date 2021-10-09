@@ -11,6 +11,10 @@
 - Embedded Systems
 - Drivers
 
+##### Examples of Low-Level Langauges (LLL)
+- Machine Langauge
+- Assembly Language
+
 The closest most programmers will come to low-level coding will probably happen in the C language. The C language is a high-level language (be it on the low side of high-level) but it provides some access to low-level programming by converting machine addresses to [pointers](https://en.wikipedia.org/wiki/Pointer_(computer_programming)).
 
 While most programmers are uninterested in Low-Level Languages, understanding how they work, why and when you'd use them can help with all sorts of things - especially reverse engineering and value engineering. 
