@@ -1,19 +1,19 @@
 ## Advantages of Low Level Languages
-1. Programs developed using low level languages are fast and memory efficient. 
-2. Programmers are able to utilize processor and memory more effectively.
-3. Lower Language programming does not need a compiler or interpreter to translate source to machine code cutting the time compilers and interpretation take.
-4. Provide direct manipulation of computer registers and storage.
-5. Directly communicates with hardware devices.
+- Programs developed using low level languages are fast and memory efficient. 
+- Allows Programmers to utilize processor and memory more effectively.
+- Lower Language programming does not need a compiler or interpreter to translate source to machine code cutting the time compilers and interpretation take.
+- Provide direct manipulation of computer registers and storage.
+- Directly communicates with hardware devices.
 
-###### Examples of Low-Level Programming 
-- Operating Systems
-- Robotics
-- Embedded Systems
-- Drivers
-
-##### Examples of Low-Level Langauges (LLL)
-- Machine Langauge
+#### Examples of Low-Level Languages (LLL)
+- Machine Language
 - Assembly Language
+
+    >###### Examples of Low-Level Programming 
+    >- Operating Systems
+    >- Robotics
+    >- Embedded Systems
+    >- Drivers
 
 The closest most programmers will come to low-level coding will probably happen in the C language. The C language is a high-level language (be it on the low side of high-level) but it provides some access to low-level programming by converting machine addresses to [pointers](https://en.wikipedia.org/wiki/Pointer_(computer_programming)).
 
